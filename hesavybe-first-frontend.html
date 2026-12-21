@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21104d">
+  <title>HESAVYBE — Your World. Your People. Your Vibe.</title>
+  <style>
+    :root{--purple:#241052;--blue:#376bff;--pink:#f23c9a;--ink:#17152a;--muted:#77748b;--line:#e8e5f0;--bg:#f7f6fb}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+    .top{background:linear-gradient(125deg,#21104d,#382080 60%,#2459d6);color:white;padding:30px 20px 34px;text-align:center}
+    .brand{font-size:30px;font-weight:900;letter-spacing:2px}.tag{font-size:13px;margin-top:7px;opacity:.9}
+    .wrap{width:min(100% - 28px,480px);margin:25px auto}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 35px #2410520c}
+    h1{font-size:22px;margin:0 0 8px;color:var(--purple)}.sub{font-size:14px;color:var(--muted);line-height:1.5;margin:0 0 20px}
+    label{display:block;font-size:13px;font-weight:700;margin:14px 0 7px}
+    input,textarea,select{width:100%;border:1px solid #dcd8e8;border-radius:11px;padding:13px 12px;font:inherit;font-size:15px;background:#fff;color:var(--ink);outline:none}
+    input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #376bff18}
+    button{border:0;border-radius:11px;padding:13px 16px;font-size:15px;font-weight:800;cursor:pointer}
+    .primary{width:100%;color:white;background:linear-gradient(100deg,var(--purple),var(--blue));margin-top:18px}
+    .secondary{background:#f0edfa;color:var(--purple)}.tabs{display:flex;gap:8px;margin-bottom:18px}.tabs button{flex:1}
+    .tabs .active{background:var(--purple);color:white}.hidden{display:none!important}
+    .msg{font-size:13px;line-height:1.5;margin-top:14px;padding:11px;border-radius:10px;display:none;white-space:pre-wrap}
+    .error{display:block;background:#fff0f1;color:#a51e37}.success{display:block;background:#eaf8f0;color:#176b3a}.info{display:block;background:#eef3ff;color:#244b9c}
+    .homehead{display:flex;align-items:center;justify-content:space-between;gap:12px}.small{font-size:12px;color:var(--muted)}
+    .profilebox{margin-top:18px;padding:16px;border:1px solid var(--line);border-radius:14px;background:#fcfbff}
+    .avatar{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--blue));display:grid;place-items:center;color:white;font-size:22px;font-weight:900}
+    .profiletop{display:flex;align-items:center;gap:12px}.pill{font-size:11px;font-weight:800;color:#4c328f;background:#f0eaff;border-radius:20px;padding:5px 9px}
+    .footer{text-align:center;color:#9894a7;font-size:11px;margin:20px 0 30px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">HESAVYBE</div>
+    <div class="tag">Your World. Your People. Your Vibe.</div>
+  </header>
+
+  <main class="wrap">
+    <section class="card" id="authCard">
+      <div class="tabs">
+        <button id="loginTab" class="active" type="button">LOG IN</button>
+        <button id="registerTab" class="secondary" type="button">CREATE ACCOUNT</button>
+      </div>
+      <div id="loginPanel">
+        <h1>Welcome back</h1>
+        <p class="sub">Log in with the phone number and password connected to your HESABORA account.</p>
+        <label for="loginPhone">Phone number</label>
+        <input id="loginPhone" type="tel" autocomplete="tel" placeholder="+2547XXXXXXXX">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password">
+        <button class="primary" id="loginBtn" type="button">LOG IN</button>
+      </div>
+      <div id="registerPanel" class="hidden">
+        <h1>Create your account</h1>
+        <p class="sub">Use your existing HESABORA account if you already registered. New users can create one here.</p>
+        <label for="regPhone">Phone number</label>
+        <input id="regPhone" type="tel" autocomplete="tel" placeholder="+2547XXXXXXXX">
+        <label for="regPassword">Create password</label>
+        <input id="regPassword" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters">
+        <label for="regName">Your display name</label>
+        <input id="regName" type="text" maxlength="80" placeholder="How people will see you">
+        <label for="regUsername">Choose a username</label>
+        <input id="regUsername" type="text" maxlength="30" placeholder="e.g. bengo_psalmist">
+        <button class="primary" id="registerBtn" type="button">CREATE ACCOUNT</button>
+      </div>
+      <div id="authMessage" class="msg"></div>
+    </section>
+
+    <section class="card hidden" id="profileCard">
+      <div class="homehead">
+        <div><h1>Welcome to HESAVYBE</h1><div class="small">Your social space starts here.</div></div>
+        <button id="logoutBtn" class="secondary" type="button">Log out</button>
+      </div>
+      <div class="profilebox">
+        <div class="profiletop">
+          <div class="avatar" id="avatarInitial">H</div>
+          <div><strong id="profileName">Your profile</strong><div class="small" id="profileUsername">@username</div><div style="margin-top:6px"><span class="pill">PERSONAL PROFILE</span></div></div>
+        </div>
+        <p class="sub" id="profileBio" style="margin:15px 0 0">Add a bio to tell people about yourself.</p>
+      </div>
+      <div class="msg info" style="display:block">This is the first frontend foundation. We will add profile editing, profile switching, the feed, posts, stories and messaging in the next development stages.</div>
+    </section>
+    <div class="footer">HESAVYBE · Your World. Your People. Your Vibe.</div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script>
+    // HESAVYBE uses the existing HESABORA Supabase project and shared authentication.
+    const SUPABASE_URL = "https://ivdvfacwjygnrnnstbji.supabase.co";
+    const SUPABASE_PUBLIC_KEY = "sb_publishable_GXaoW9fbDamZKxsWFEEQvw_bS71EhYU";
+    const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLIC_KEY);
+
+    const $ = id => document.getElementById(id);
+    function showMessage(message, type="info") {
+      const box=$("authMessage"); box.textContent=message; box.className="msg "+type;
+    }
+    function phoneValue(value){return value.trim().replace(/\s+/g,"");}
+    function cleanUsername(value){return value.trim().toLowerCase().replace(/^@/,"").replace(/[^a-z0-9_.]/g,"");}
+    function showLogin(){
+      $("loginPanel").classList.remove("hidden"); $("registerPanel").classList.add("hidden");
+      $("loginTab").className="active"; $("registerTab").className="secondary"; $("authMessage").className="msg";
+    }
+    function showRegister(){
+      $("registerPanel").classList.remove("hidden"); $("loginPanel").classList.add("hidden");
+      $("registerTab").className="active"; $("loginTab").className="secondary"; $("authMessage").className="msg";
+    }
+    $("loginTab").onclick=showLogin; $("registerTab").onclick=showRegister;
+
+    async function loadHesavybeProfile(user){
+      const {data,error}=await supabaseClient.from("hesavybe_profiles")
+        .select("id,username,display_name,bio,profile_type")
+        .eq("user_id",user.id).eq("profile_type","personal").limit(1).maybeSingle();
+      if(error) throw error;
+      if(!data){
+        $("authCard").classList.remove("hidden"); $("profileCard").classList.add("hidden");
+        showMessage("Your shared account is signed in, but a HESAVYBE personal profile has not been created yet. Use CREATE ACCOUNT only if this is a new account. We will add safe profile setup next.", "info");
+        return;
+      }
+      $("authCard").classList.add("hidden"); $("profileCard").classList.remove("hidden");
+      $("profileName").textContent=data.display_name||"HESAVYBE user";
+      $("profileUsername").textContent="@"+(data.username||"username");
+      $("profileBio").textContent=data.bio||"Add a bio to tell people about yourself.";
+      $("avatarInitial").textContent=(data.display_name||"H").trim().charAt(0).toUpperCase();
+    }
+    async function refreshSession(){
+      const {data:{session},error}=await supabaseClient.auth.getSession();
+      if(error) return;
+      if(session?.user){try{await loadHesavybeProfile(session.user);}catch(e){showMessage("Signed in, but profile loading needs attention: "+e.message,"error");}}
+    }
+
+    $("loginBtn").onclick=async()=>{
+      const phone=phoneValue($("loginPhone").value),password=$("loginPassword").value;
+      if(!phone||!password){showMessage("Enter your phone number and password.","error");return;}
+      $("loginBtn").disabled=true; $("loginBtn").textContent="LOGGING IN...";
+      const {data,error}=await supabaseClient.auth.signInWithPassword({phone,password});
+      $("loginBtn").disabled=false; $("loginBtn").textContent="LOG IN";
+      if(error){showMessage(error.message,"error");return;}
+      try{await loadHesavybeProfile(data.user);}catch(e){showMessage("Login succeeded, but profile loading failed: "+e.message,"error");}
+    };
+
+    $("registerBtn").onclick=async()=>{
+      const phone=phoneValue($("regPhone").value),password=$("regPassword").value;
+      const displayName=$("regName").value.trim(),username=cleanUsername($("regUsername").value);
+      if(!phone||!password||!displayName||!username){showMessage("Complete all fields before continuing.","error");return;}
+      if(password.length<8){showMessage("Use a password with at least 8 characters.","error");return;}
+      if(username.length<3){showMessage("Your username must have at least 3 characters.","error");return;}
+      $("registerBtn").disabled=true; $("registerBtn").textContent="CREATING...";
+      const {data,error}=await supabaseClient.auth.signUp({
+        phone,password,
+        options:{data:{display_name:displayName,username,app_source:"hesavybe"}}
+      });
+      $("registerBtn").disabled=false; $("registerBtn").textContent="CREATE ACCOUNT";
+      if(error){showMessage(error.message,"error");return;}
+      if(data.session && data.user){
+        showMessage("Account created. Profile setup will be connected in the next step.","success");
+        try{await loadHesavybeProfile(data.user);}catch(e){showMessage("Account created, but profile loading failed: "+e.message,"error");}
+      }else{
+        showMessage("The registration request was accepted, but Supabase has not opened a session. Check your Supabase phone-auth confirmation settings before continuing. No profile has been created by this page yet.","info");
+      }
+    };
+    $("logoutBtn").onclick=async()=>{await supabaseClient.auth.signOut();$("profileCard").classList.add("hidden");$("authCard").classList.remove("hidden");showLogin();};
+    refreshSession();
+  </script>
+</body>
+</html>
