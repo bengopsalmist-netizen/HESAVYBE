@@ -10,15 +10,18 @@
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#f8f5ff,#eef4ff);font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);min-height:100vh}
 .top{padding:22px 18px;text-align:center;color:white;background:linear-gradient(110deg,#35106d,#235bd0 62%,#e23b9b)}
 .brand{font-size:25px;font-weight:900;letter-spacing:1px}.tag{font-size:13px;opacity:.92;margin-top:3px}
-.wrap{max-width:520px;margin:28px auto;padding:0 15px}.card{background:white;border:1px solid #eee8f7;border-radius:22px;padding:23px;box-shadow:0 12px 38px #32106412}
-.tabs{display:flex;gap:8px;margin-bottom:20px}.tabs button{flex:1;padding:12px;border-radius:12px;border:0;background:#f1edf8;color:#554b66;font-weight:750}.tabs button.active{background:var(--purple);color:white}
-h1{font-size:23px;margin:0 0 7px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 18px}
-label{display:block;font-size:13px;font-weight:700;margin:13px 0 6px}input{width:100%;padding:13px;border:1px solid #dcd5e8;border-radius:11px;font-size:15px;outline:none}input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2878ee18}
-button.primary{width:100%;border:0;border-radius:12px;padding:14px;margin-top:19px;background:linear-gradient(100deg,var(--purple),var(--blue),var(--pink));color:white;font-weight:800;font-size:15px}
+.wrap{max-width:620px;margin:24px auto;padding:0 14px}.card{background:white;border:1px solid #eee8f7;border-radius:20px;padding:20px;margin-bottom:15px;box-shadow:0 12px 38px #32106412}
+.tabs,.actions{display:flex;gap:8px;margin-bottom:18px}.tabs button,.secondary{flex:1;padding:12px;border-radius:12px;border:0;background:#f1edf8;color:#554b66;font-weight:750}.tabs button.active{background:var(--purple);color:white}
+h1{font-size:22px;margin:0 0 7px}h2{font-size:18px;margin:0 0 12px}.sub{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 16px}
+label{display:block;font-size:13px;font-weight:700;margin:13px 0 6px}input,textarea,select{width:100%;padding:12px;border:1px solid #dcd5e8;border-radius:11px;font-size:15px;outline:none;background:#fff;color:var(--ink)}textarea{min-height:90px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2878ee18}
+button.primary{width:100%;border:0;border-radius:12px;padding:14px;margin-top:16px;background:linear-gradient(100deg,var(--purple),var(--blue),var(--pink));color:white;font-weight:800;font-size:15px}
 button:disabled{opacity:.55}.msg{display:none;margin-top:14px;padding:12px;border-radius:10px;font-size:13px;line-height:1.45}.msg.show{display:block}.msg.error{background:#fff0f0;color:#9a2020}.msg.success{background:#eaf9f0;color:#17683b}.msg.info{background:#eef4ff;color:#234c8b}
-.hidden{display:none!important}.profile{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:17px}.profiletop{display:flex;align-items:center;gap:13px}.avatar{height:54px;width:54px;border-radius:50%;display:grid;place-items:center;color:white;font-size:22px;font-weight:800;background:linear-gradient(135deg,var(--purple),var(--blue),var(--pink))}
-.small{font-size:13px;color:var(--muted);margin-top:3px}.pill{display:inline-block;margin-top:7px;background:#f1eaff;color:#5923a3;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:800;letter-spacing:.5px}
-.footer{text-align:center;color:#92899e;font-size:11px;margin:20px 0 30px}
+.hidden{display:none!important}.small{font-size:13px;color:var(--muted);margin-top:4px}.pill{display:inline-block;margin-top:7px;background:#f1eaff;color:#5923a3;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:800;letter-spacing:.5px}
+.cover{height:130px;border-radius:15px;background:linear-gradient(110deg,#35106d,#235bd0 62%,#e23b9b);background-size:cover;background-position:center;position:relative;margin-bottom:-32px}
+.profiletop{display:flex;align-items:end;gap:13px;padding:0 10px;position:relative}.avatar{height:76px;width:76px;flex:0 0 76px;border-radius:50%;display:grid;place-items:center;color:white;font-size:27px;font-weight:800;background:linear-gradient(135deg,var(--purple),var(--blue),var(--pink));border:4px solid white;background-size:cover;background-position:center}
+.profilemeta{padding-bottom:5px;min-width:0}.profilemeta strong{font-size:19px}.profilebody{padding:12px 10px 4px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.profile-list{display:grid;gap:8px}.profile-choice{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);padding:11px;border-radius:12px}.profile-choice button{border:0;border-radius:9px;padding:9px 12px;background:#f1eaff;color:#54219c;font-weight:750}
+.file-note{font-size:12px;color:var(--muted);margin-top:5px}.footer{text-align:center;color:#92899e;font-size:11px;margin:20px 0 30px}
+@media(max-width:420px){.row{grid-template-columns:1fr}.card{padding:16px}}
 </style>
 </head>
 <body>
@@ -39,13 +42,49 @@ button:disabled{opacity:.55}.msg{display:none;margin-top:14px;padding:12px;borde
 <label for="regName">Your display name</label><input id="regName" type="text" maxlength="80" placeholder="How people will see you">
 <label for="regUsername">Choose a username</label><input id="regUsername" type="text" maxlength="30" placeholder="e.g. bengo_psalmist">
 <button class="primary" id="registerBtn" type="button">CREATE ACCOUNT</button>
-</div>
-<div id="authMessage" class="msg"></div>
+</div><div id="authMessage" class="msg"></div>
 </section>
-<section class="card hidden" id="profileCard">
-<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><h1>Welcome to HESAVYBE</h1><div class="small">Your social space starts here.</div></div><button id="logoutBtn" type="button" style="border:0;border-radius:10px;padding:10px;background:#f1edf8;color:#4d2781;font-weight:700">Log out</button></div>
-<div class="profile"><div class="profiletop"><div class="avatar" id="avatarInitial">H</div><div><strong id="profileName">Your profile</strong><div class="small" id="profileUsername">@username</div><span class="pill">PERSONAL PROFILE</span></div></div><p class="sub" id="profileBio" style="margin:14px 0 0">Welcome to HESAVYBE.</p></div>
-<div class="msg info show">Your account is connected. Profile editing, switching profiles, feed, stories, communities and messaging will be added in the next stages.</div>
+
+<section class="hidden" id="appArea">
+<section class="card">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><div><h1>Your HESAVYBE profile</h1><div class="small">Manage your identity and profiles.</div></div><button id="logoutBtn" type="button" class="secondary" style="flex:0 0 auto">Log out</button></div>
+<div class="cover" id="coverPreview"></div>
+<div class="profiletop"><div class="avatar" id="avatarPreview">H</div><div class="profilemeta"><strong id="viewName">Your profile</strong><div class="small" id="viewUsername">@username</div><span class="pill" id="viewType">PERSONAL PROFILE</span></div></div>
+<div class="profilebody"><p class="sub" id="viewBio" style="margin:8px 0">Welcome to HESAVYBE.</p><div class="small" id="viewLocation"></div><div class="small" id="viewPrivacy"></div></div>
+</section>
+
+<section class="card">
+<h2>Edit active profile</h2><p class="sub">Update the details people see on this profile. Usernames must be unique.</p>
+<label for="editName">Display name</label><input id="editName" maxlength="80">
+<label for="editUsername">Username</label><input id="editUsername" maxlength="30">
+<label for="editBio">Bio</label><textarea id="editBio" maxlength="500" placeholder="Tell people a little about yourself"></textarea>
+<label for="editLocation">Location</label><input id="editLocation" maxlength="100" placeholder="Town or city">
+<label for="editPrivacy">Profile privacy</label><select id="editPrivacy"><option value="false">Public profile</option><option value="true">Private profile</option></select>
+<button class="primary" id="saveProfileBtn" type="button">SAVE PROFILE CHANGES</button>
+<div id="editMessage" class="msg"></div>
+</section>
+
+<section class="card">
+<h2>Profile photos</h2><p class="sub">Choose a profile picture and cover photo. Images are stored privately in your HESAVYBE profile storage.</p>
+<label for="avatarFile">Profile picture</label><input id="avatarFile" type="file" accept="image/jpeg,image/png,image/webp"><div class="file-note">JPEG, PNG or WebP · Maximum 5 MB</div>
+<button class="primary" id="uploadAvatarBtn" type="button">UPLOAD PROFILE PICTURE</button>
+<label for="coverFile">Cover photo</label><input id="coverFile" type="file" accept="image/jpeg,image/png,image/webp"><div class="file-note">JPEG, PNG or WebP · Maximum 5 MB</div>
+<button class="primary" id="uploadCoverBtn" type="button">UPLOAD COVER PHOTO</button>
+<div id="photoMessage" class="msg"></div>
+</section>
+
+<section class="card">
+<h2>Create another profile</h2><p class="sub">Create a Business or Creator profile under the same login. Your personal profile will remain available.</p>
+<label for="newType">Profile type</label><select id="newType"><option value="business">Business profile</option><option value="creator">Creator profile</option></select>
+<label for="newName">Display name</label><input id="newName" maxlength="80" placeholder="Business or creator name">
+<label for="newUsername">Username</label><input id="newUsername" maxlength="30" placeholder="Choose a unique username">
+<button class="primary" id="createProfileBtn" type="button">CREATE PROFILE</button>
+<div id="createMessage" class="msg"></div>
+</section>
+
+<section class="card">
+<h2>Switch profile</h2><p class="sub">Choose which of your profiles is currently active.</p><div class="profile-list" id="profileList"></div>
+</section>
 </section>
 <div class="footer">HESAVYBE · Your World. Your People. Your Vibe.</div>
 </main>
@@ -55,55 +94,54 @@ const SUPABASE_URL="https://ivdvfacwjygnrnnstbji.supabase.co";
 const SUPABASE_PUBLIC_KEY="sb_publishable_GXaoW9fbDamZKxsWFEEQvw_bS71EhYU";
 const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_PUBLIC_KEY);
 const $=id=>document.getElementById(id);
-function message(t,type="info"){const e=$("authMessage");e.textContent=t;e.className="msg show "+type}
+const BUCKET="hesavybe-profile-media";
+let currentUser=null,profiles=[],activeProfile=null;
+function showMessage(id,t,type="info"){const e=$(id);e.textContent=t;e.className="msg show "+type}
 function normalizePhone(v){let p=v.trim().replace(/[\s()-]/g,"");if(/^0[17]\d{8}$/.test(p))p="+254"+p.slice(1);else if(/^254[17]\d{8}$/.test(p))p="+"+p;else if(/^[17]\d{8}$/.test(p))p="+254"+p;if(!/^\+254[17]\d{8}$/.test(p))throw Error("Enter a valid Kenyan number, e.g. 0712345678.");return p}
 function authEmail(phone){return phone.replace("+","")+"@login.hesabora.app"}
 function usernameClean(v){return v.trim().toLowerCase().replace(/^@/,"").replace(/[^a-z0-9_.]/g,"")}
-function showLogin(){ $("loginPanel").classList.remove("hidden");$("registerPanel").classList.add("hidden");$("loginTab").className="active";$("registerTab").className="";$("authMessage").className="msg"}
-function showRegister(){ $("registerPanel").classList.remove("hidden");$("loginPanel").classList.add("hidden");$("registerTab").className="active";$("loginTab").className="";$("authMessage").className="msg"}
+function showLogin(){$("loginPanel").classList.remove("hidden");$("registerPanel").classList.add("hidden");$("loginTab").className="active";$("registerTab").className="";$("authMessage").className="msg"}
+function showRegister(){$("registerPanel").classList.remove("hidden");$("loginPanel").classList.add("hidden");$("registerTab").className="active";$("loginTab").className="";$("authMessage").className="msg"}
 $("loginTab").onclick=showLogin;$("registerTab").onclick=showRegister;
 async function ensurePersonalProfile(user,preferredName="",preferredUsername=""){
- let {data,error}=await db.from("hesavybe_profiles").select("id,username,display_name,bio,profile_type").eq("user_id",user.id).eq("profile_type","personal").limit(1).maybeSingle();
- if(error)throw error;
- if(!data){
-  const meta=user.user_metadata||{};
-  const name=(preferredName||meta.display_name||meta.full_name||"HESAVYBE Member").trim();
-  let base=usernameClean(preferredUsername||meta.username||("member_"+user.id.replace(/-/g,"").slice(0,8)));
-  if(base.length<3)base="member_"+user.id.slice(0,8);
-  let candidate=base,inserted=null,lastError=null;
-  for(let i=0;i<5;i++){
-   const result=await db.from("hesavybe_profiles").insert({user_id:user.id,profile_type:"personal",username:candidate,display_name:name,bio:""}).select("id,username,display_name,bio,profile_type").single();
-   if(!result.error){inserted=result.data;break}
-   lastError=result.error;
-   if(/duplicate|unique/i.test(result.error.message))candidate=base.slice(0,23)+"_"+Math.random().toString(36).slice(2,6);
-   else break;
-  }
-  if(!inserted)throw lastError||Error("Could not create your HESAVYBE profile.");
-  data=inserted;
+ let {data,error}=await db.from("hesavybe_profiles").select("*").eq("user_id",user.id).eq("profile_type","personal").limit(1).maybeSingle();if(error)throw error;
+ if(!data){const meta=user.user_metadata||{},name=(preferredName||meta.display_name||meta.full_name||"HESAVYBE Member").trim();let base=usernameClean(preferredUsername||meta.username||("member_"+user.id.replace(/-/g,"").slice(0,8)));if(base.length<3)base="member_"+user.id.slice(0,8);let candidate=base,inserted=null,lastError=null;
+  for(let i=0;i<5;i++){const r=await db.from("hesavybe_profiles").insert({user_id:user.id,profile_type:"personal",username:candidate,display_name:name,bio:"",is_verified:false}).select("*").single();if(!r.error){inserted=r.data;break}lastError=r.error;if(/duplicate|unique/i.test(r.error.message))candidate=base.slice(0,23)+"_"+Math.random().toString(36).slice(2,6);else break}
+  if(!inserted)throw lastError||Error("Could not create your HESAVYBE profile.");data=inserted;
  }
- $("authCard").classList.add("hidden");$("profileCard").classList.remove("hidden");
- $("profileName").textContent=data.display_name||"HESAVYBE Member";
- $("profileUsername").textContent="@"+(data.username||"username");
- $("profileBio").textContent=data.bio||"Welcome to HESAVYBE. Your world, your people, your vibe.";
- $("avatarInitial").textContent=(data.display_name||"H").trim().charAt(0).toUpperCase();
 }
-async function login(){
- const b=$("loginBtn");try{const phone=normalizePhone($("loginPhone").value),password=$("loginPassword").value;if(!password)throw Error("Enter your password.");b.disabled=true;b.textContent="LOGGING IN...";const {data,error}=await db.auth.signInWithPassword({email:authEmail(phone),password});if(error)throw error;await ensurePersonalProfile(data.user)}catch(e){message(e.message||"Login failed.","error")}finally{b.disabled=false;b.textContent="LOG IN"}}
+async function loadProfiles(preferredId=null){
+ const {data,error}=await db.from("hesavybe_profiles").select("*").eq("user_id",currentUser.id).order("created_at",{ascending:true});if(error)throw error;
+ profiles=data||[];if(!profiles.length)throw Error("No profiles were found for this account.");
+ const saved=preferredId||localStorage.getItem("hesavybe_active_profile_"+currentUser.id);
+ activeProfile=profiles.find(p=>p.id===saved)||profiles.find(p=>p.profile_type==="personal")||profiles[0];
+ localStorage.setItem("hesavybe_active_profile_"+currentUser.id,activeProfile.id);
+ await renderProfiles();
+}
+async function signedImage(path){if(!path)return "";const {data,error}=await db.storage.from(BUCKET).createSignedUrl(path,3600);if(error){console.warn(error);return ""}return data.signedUrl}
+async function renderProfiles(){
+ const avatar=await signedImage(activeProfile.profile_picture),cover=await signedImage(activeProfile.cover_photo);
+ $("viewName").textContent=activeProfile.display_name||"HESAVYBE Member";$("viewUsername").textContent="@"+activeProfile.username;
+ $("viewType").textContent=(activeProfile.profile_type||"personal").toUpperCase()+" PROFILE";
+ $("viewBio").textContent=activeProfile.bio||"Welcome to HESAVYBE. Your world, your people, your vibe.";
+ $("viewLocation").textContent=activeProfile.location?"📍 "+activeProfile.location:"";
+ $("viewPrivacy").textContent=activeProfile.is_private?"🔒 Private profile":"🌐 Public profile";
+ $("avatarPreview").style.backgroundImage=avatar?`url("${avatar}")`:"";$("avatarPreview").textContent=avatar?"":(activeProfile.display_name||"H").trim().charAt(0).toUpperCase();
+ $("coverPreview").style.backgroundImage=cover?`url("${cover}")`:"linear-gradient(110deg,#35106d,#235bd0 62%,#e23b9b)";
+ $("editName").value=activeProfile.display_name||"";$("editUsername").value=activeProfile.username||"";$("editBio").value=activeProfile.bio||"";$("editLocation").value=activeProfile.location||"";$("editPrivacy").value=String(!!activeProfile.is_private);
+ $("profileList").innerHTML="";
+ for(const p of profiles){const row=document.createElement("div");row.className="profile-choice";const info=document.createElement("div");const title=document.createElement("strong");title.textContent=p.display_name||"Unnamed profile";const detail=document.createElement("div");detail.className="small";detail.textContent=p.profile_type.toUpperCase()+" · @"+p.username;info.append(title,detail);const btn=document.createElement("button");btn.type="button";btn.textContent=p.id===activeProfile.id?"ACTIVE":"SWITCH";btn.disabled=p.id===activeProfile.id;btn.onclick=async()=>{try{await loadProfiles(p.id)}catch(e){showMessage("editMessage",e.message,"error")}};row.append(info,btn);$("profileList").append(row)}
+}
+async function enterApp(user){currentUser=user;await ensurePersonalProfile(user);$("authCard").classList.add("hidden");$("appArea").classList.remove("hidden");await loadProfiles()}
+async function login(){const b=$("loginBtn");try{const phone=normalizePhone($("loginPhone").value),password=$("loginPassword").value;if(!password)throw Error("Enter your password.");b.disabled=true;b.textContent="LOGGING IN...";const {data,error}=await db.auth.signInWithPassword({email:authEmail(phone),password});if(error)throw error;await enterApp(data.user)}catch(e){showMessage("authMessage",e.message||"Login failed.","error")}finally{b.disabled=false;b.textContent="LOG IN"}}
 $("loginBtn").onclick=login;
-$("registerBtn").onclick=async()=>{
- const b=$("registerBtn");try{
-  const phone=normalizePhone($("regPhone").value),password=$("regPassword").value,name=$("regName").value.trim(),username=usernameClean($("regUsername").value);
-  if(password.length<8)throw Error("Use a password with at least 8 characters.");
-  if(!name)throw Error("Enter your display name.");
-  if(username.length<3||username.length>30)throw Error("Username must be 3–30 characters.");
-  b.disabled=true;b.textContent="CREATING ACCOUNT...";
-  const {data,error}=await db.auth.signUp({email:authEmail(phone),password,options:{data:{phone_number:phone,display_name:name,username,app_source:"hesavybe"}}});
-  if(error)throw error;
-  if(data.session&&data.user){await ensurePersonalProfile(data.user,name,username);message("Your account and HESAVYBE profile are ready.","success")}
-  else{message("Registration was submitted, but no active session was returned. Do not register again. Check the confirmation settings in Supabase, then log in using the same phone number and password.","info")}
- }catch(e){message(e.message||"Registration failed.","error")}finally{b.disabled=false;b.textContent="CREATE ACCOUNT"}
-};
-$("logoutBtn").onclick=async()=>{await db.auth.signOut();$("profileCard").classList.add("hidden");$("authCard").classList.remove("hidden");showLogin()};
-(async()=>{const {data,error}=await db.auth.getSession();if(!error&&data.session){try{await ensurePersonalProfile(data.session.user)}catch(e){message("Signed in, but profile setup needs attention: "+e.message,"error")}}})();
+$("registerBtn").onclick=async()=>{const b=$("registerBtn");try{const phone=normalizePhone($("regPhone").value),password=$("regPassword").value,name=$("regName").value.trim(),username=usernameClean($("regUsername").value);if(password.length<8)throw Error("Use a password with at least 8 characters.");if(!name)throw Error("Enter your display name.");if(username.length<3||username.length>30)throw Error("Username must be 3–30 characters.");b.disabled=true;b.textContent="CREATING ACCOUNT...";const {data,error}=await db.auth.signUp({email:authEmail(phone),password,options:{data:{phone_number:phone,display_name:name,username,app_source:"hesavybe"}}});if(error)throw error;if(data.session&&data.user){await enterApp(data.user);showMessage("authMessage","Your account and HESAVYBE profile are ready.","success")}else showMessage("authMessage","Registration was submitted, but no active session was returned. Do not register again. Check the confirmation settings in Supabase, then log in using the same phone number and password.","info")}catch(e){showMessage("authMessage",e.message||"Registration failed.","error")}finally{b.disabled=false;b.textContent="CREATE ACCOUNT"}};
+$("saveProfileBtn").onclick=async()=>{const b=$("saveProfileBtn");try{const username=usernameClean($("editUsername").value),name=$("editName").value.trim();if(!name)throw Error("Display name is required.");if(username.length<3||username.length>30)throw Error("Username must be 3–30 characters.");b.disabled=true;b.textContent="SAVING...";const patch={display_name:name,username,bio:$("editBio").value.trim(),location:$("editLocation").value.trim(),is_private:$("editPrivacy").value==="true",updated_at:new Date().toISOString()};const {data,error}=await db.from("hesavybe_profiles").update(patch).eq("id",activeProfile.id).eq("user_id",currentUser.id).select("*").single();if(error)throw error;activeProfile=data;profiles=profiles.map(p=>p.id===data.id?data:p);await renderProfiles();showMessage("editMessage","Profile updated successfully.","success")}catch(e){showMessage("editMessage",e.message||"Could not save profile.","error")}finally{b.disabled=false;b.textContent="SAVE PROFILE CHANGES"}};
+async function uploadPhoto(kind){const file=$(kind==="avatar"?"avatarFile":"coverFile").files[0];if(!file)throw Error("Choose an image first.");if(!["image/jpeg","image/png","image/webp"].includes(file.type))throw Error("Choose a JPEG, PNG or WebP image.");if(file.size>5*1024*1024)throw Error("Image must be 5 MB or smaller.");const ext=file.type==="image/jpeg"?"jpg":file.type.split("/")[1];const path=`${currentUser.id}/${activeProfile.id}/${kind}_${Date.now()}.${ext}`;const {error:upErr}=await db.storage.from(BUCKET).upload(path,file,{contentType:file.type,upsert:false});if(upErr)throw upErr;const field=kind==="avatar"?"profile_picture":"cover_photo";const {data,error}=await db.from("hesavybe_profiles").update({[field]:path,updated_at:new Date().toISOString()}).eq("id",activeProfile.id).eq("user_id",currentUser.id).select("*").single();if(error)throw error;activeProfile=data;profiles=profiles.map(p=>p.id===data.id?data:p);await renderProfiles();$(kind==="avatar"?"avatarFile":"coverFile").value="";return kind==="avatar"?"Profile picture uploaded.":"Cover photo uploaded."}
+$("uploadAvatarBtn").onclick=async()=>{const b=$("uploadAvatarBtn");try{b.disabled=true;b.textContent="UPLOADING...";showMessage("photoMessage",await uploadPhoto("avatar"),"success")}catch(e){showMessage("photoMessage",e.message||"Upload failed.","error")}finally{b.disabled=false;b.textContent="UPLOAD PROFILE PICTURE"}};
+$("uploadCoverBtn").onclick=async()=>{const b=$("uploadCoverBtn");try{b.disabled=true;b.textContent="UPLOADING...";showMessage("photoMessage",await uploadPhoto("cover"),"success")}catch(e){showMessage("photoMessage",e.message||"Upload failed.","error")}finally{b.disabled=false;b.textContent="UPLOAD COVER PHOTO"}};
+$("createProfileBtn").onclick=async()=>{const b=$("createProfileBtn");try{const type=$("newType").value,name=$("newName").value.trim(),username=usernameClean($("newUsername").value);if(!name)throw Error("Enter a display name.");if(username.length<3||username.length>30)throw Error("Username must be 3–30 characters.");if(profiles.some(p=>p.profile_type===type)){}b.disabled=true;b.textContent="CREATING...";const {data,error}=await db.from("hesavybe_profiles").insert({user_id:currentUser.id,profile_type:type,display_name:name,username,bio:"",is_private:false,is_verified:false}).select("*").single();if(error)throw error;$("newName").value="";$("newUsername").value="";await loadProfiles(data.id);showMessage("createMessage",type.charAt(0).toUpperCase()+type.slice(1)+" profile created.","success")}catch(e){showMessage("createMessage",e.message||"Could not create profile.","error")}finally{b.disabled=false;b.textContent="CREATE PROFILE"}};
+$("logoutBtn").onclick=async()=>{await db.auth.signOut();currentUser=null;profiles=[];activeProfile=null;$("appArea").classList.add("hidden");$("authCard").classList.remove("hidden");showLogin()};
+(async()=>{const {data,error}=await db.auth.getSession();if(!error&&data.session){try{await enterApp(data.session.user)}catch(e){$("authCard").classList.remove("hidden");showMessage("authMessage","Signed in, but profile setup needs attention: "+e.message,"error")}}})();
 </script>
 </body></html>
